@@ -1,0 +1,9 @@
+*.log
+*.bak*
+*.py
+update_dashboard.sh
+fleet_api.py
+pay_webhook.py
+tender_alerts.py
+yoco_server.py
+.DS_Store
